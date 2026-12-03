@@ -1,6 +1,6 @@
 # ADR-003: Stack tecnológico de Académika
 
-**Estado:** Aceptado
+**Estado:** Aceptado — fila Frontend reemplazada por [ADR-008](ADR-008-ui-kit-mantine.md)
 **Fecha:** 2026-04-09
 
 ## Contexto
@@ -21,7 +21,7 @@ Stack completo adoptado:
 | Capa | Tecnología | Notas |
 |---|---|---|
 | **Backend** | Python + FastAPI | Ecosistema AI nativo, experiencia previa de Lean |
-| **Frontend** | Next.js + React + shadcn/ui | DX sólido, componentes UI aceleran prototipado |
+| **Frontend** | Next.js + React + ~~shadcn/ui~~ Mantine | Reemplazado por [ADR-008](ADR-008-ui-kit-mantine.md): shadcn/ui nunca se adoptó |
 | **Base de datos** | PostgreSQL + pgvector | Datos relacionales académicos + embeddings en una sola DB |
 | **ORM / Migrations** | SQLAlchemy + Alembic | Stack clásico y conocido; SQLModel descartado por versioning 0.0.x |
 | **Cache** | Redis | Para sesiones, rate limiting LLM y cache de queries frecuentes |
